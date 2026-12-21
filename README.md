@@ -10,9 +10,10 @@ Computer Engineering student (STI College Ortigas-Cainta, Class of 2028), Java d
 - **Operations & Data:** Multi-branch ERP administration, inventory systems, and structured data analysis.
 
 ### Technical Stack
-- **Languages:** Java, Python, SQL, C/C++
-- **Frameworks & Tools:** Java Swing, FlatLaf, SQLite, MongoDB Atlas, Apache PDFBox, Launch4j, Git, Odoo ERP
-- **Hardware & Diagnostics:** Desktop/laptop board troubleshooting, PCB fabrication, automotive/motorcycle electrical systems
+* **Languages:** Java, TypeScript, Python, SQL, C/C++
+* **Web & Databases:** Next.js, Drizzle ORM, Neon (PostgreSQL), Better Auth, MongoDB Atlas, SQLite, Cloudflare Pages, Vercel
+* **Desktop & Tooling:** Java Swing, FlatLaf, Apache PDFBox, Launch4j, Git, Odoo ERP, Onshape
+* **Hardware & Diagnostics:** Desktop/laptop board troubleshooting, PCB fabrication (ferric chloride), NE555P/CD4017BE circuits, automotive/motorcycle electrical systems
 
 ### Focus
 - Scaling modular manufacturing and POS desktop tools for multi-branch operations
