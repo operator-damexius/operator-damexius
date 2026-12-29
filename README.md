@@ -1,21 +1,40 @@
-# Daimler San Pedro (`@operator-damexius`)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=operator-damexius&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=operator-damexius&mode=dark&v=2026-11-11" width="100%" alt="Damexius's repositories as a metro map, one line per language" />
+</picture>
 
-Computer Engineering student (STI College Ortigas-Cainta, Class of 2028), Java desktop developer, and operations/data analyst based in Rizal, Philippines.
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-### What I Build
-- **Desktop & Business Software:** Standalone Windows applications (`I.M.S.`, `SolidGround`, `LedgerSync`, `SniffGreen`) built with Java Swing, FlatLaf, SQLite, MongoDB Atlas, Apache PDFBox, and Launch4j.
-- **Local AI Systems:** Lightweight Windows desktop AI companion and intent-classification models (6M-parameter architecture).
-- **Game Modding:** Custom faction ships, systems, and hullmods (`Expanse Security`) developed on the Starsector Java API.
-- **Hardware & Electronics:** Custom PCB etching (ferric chloride), discrete IC circuits (`NE555P`, `CD4017BE`), PC diagnostics, and electrical troubleshooting.
-- **Operations & Data:** Multi-branch ERP administration, inventory systems, and structured data analysis.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=operator-damexius&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=operator-damexius&mode=dark&v=2026-11-11" width="100%" alt="About Damexius: BSCpE '28 · Java desktop, Next.js web apps &amp;amp; local AI · Ops/Data Analyst" />
+</picture>
 
-### Technical Stack
-* **Languages:** Java, TypeScript, Python, SQL, C/C++
-* **Web & Databases:** Next.js, Drizzle ORM, Neon (PostgreSQL), Better Auth, MongoDB Atlas, SQLite, Cloudflare Pages, Vercel
-* **Desktop & Tooling:** Java Swing, FlatLaf, Apache PDFBox, Launch4j, Git, Odoo ERP, Onshape
-* **Hardware & Diagnostics:** Desktop/laptop board troubleshooting, PCB fabrication (ferric chloride), NE555P/CD4017BE circuits, automotive/motorcycle electrical systems
+<a href="https://github.com/operator-damexius/Inpay"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=operator-damexius&i=0&r=Inpay&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=operator-damexius&i=0&r=Inpay&mode=dark&v=2026-11-11" width="49%" alt="Inpay: " /></picture></a>
 
-### Focus
-- Scaling modular manufacturing and POS desktop tools for multi-branch operations
-- Expanding local intent-routing and utility tooling on resource-constrained hardware
-- Bridging low-level hardware diagnostics with production software
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=operator-damexius&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=operator-damexius&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, Java, JavaScript, CSS, HTML, Python" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=operator-damexius&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=operator-damexius&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/operator-damexius">GitHub</a> · <a href="https://inpay-phi.vercel.app/">Website</a>
+
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+
+<!-- gitskins:architecture -->
+### How [operator-damexius](https://github.com/operator-damexius/operator-damexius) works
+
+This is a GitHub profile README for a developer who builds Java desktop business software, local AI tools, game mods, and hardware projects.
+
+<a href="https://github.com/operator-damexius/operator-damexius"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=operator-damexius&amp;repo=operator-damexius&amp;theme=dark&amp;v=1798579707299">
+  <img alt="Architecture diagram of operator-damexius/operator-damexius" src="https://www.gitskins.com/api/repo-diagram/image?owner=operator-damexius&amp;repo=operator-damexius&amp;theme=light&amp;v=1798579707299">
+</picture></a>
+
+<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
+<!-- /gitskins:architecture -->
